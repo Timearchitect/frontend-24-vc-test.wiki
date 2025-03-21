@@ -10,3 +10,5 @@ hfghf
 2. sdf
 3. dsf
 4. dsf
+
+<span style="color:blue">some *blue* text</span>.
