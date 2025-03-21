@@ -7,11 +7,13 @@ Welcome to the frontend-24-vc-test wiki!
 ##### H5
 ###### H6
 
-<span style="color:green;font-weight:700;font-size:20px">
-    markdown color font styles
-</span>
+<style>
 
+ red { color: red; }
 
+</style>
+
+    <red>markdown color font styles</red>
 ---
 ***
 
