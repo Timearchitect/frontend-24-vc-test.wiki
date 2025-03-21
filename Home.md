@@ -7,13 +7,7 @@ Welcome to the frontend-24-vc-test wiki!
 ##### H5
 ###### H6
 
-<style>
 
- red { color: red; }
-
-</style>
-
-    <red>markdown color font styles</red>
 ---
 ***
 
@@ -71,6 +65,15 @@ function hello_world(){
     <td>Johansson</td>
     <td>Backend</td>
   </tr>
+</table>
 
-</table>
-</table>
+\### Project status
+
+- [x] Design
+- [x] Mockups
+- [x] Development
+- [x] Unit testing
+- [ ] QA
+- [ ] Stage
+- [ ] Beta Testing
+- [ ] Production
