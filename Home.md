@@ -42,6 +42,13 @@ __double underscores__
 
 code `console.log` function.
 
+
+```html
+  <div class="container">
+  <a href="#"> link </a>
+  </div>
+```
+
 ```js
 function hello_world(){
  return "Hello World";
